@@ -81,3 +81,7 @@ screenshots/               the finished store
 ```
 
 The store itself ran on the university's PrestaShop sandbox. This repo holds the customisation code and assets.
+
+## Related
+
+[kickoff-kits-order-integration](https://github.com/sabbir1234-ctrl/kickoff-kits-order-integration) is the next step of this project: a Python service that sends orders from this shop to Dynamics 365 Sales.
